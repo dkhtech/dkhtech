@@ -22,12 +22,8 @@ Dưới đây là bộ quy tắc (Git Workflow & Contribution Guidelines) đư�
 
 | Prefix (Tiền tố) | Khi nào dùng? | Ví dụ chuẩn |
 | --- | --- | --- |
-| **`feat/`** | Phát triển tính năng mới, màn hình mới, hoặc nâng cấp chức năng. | `feat/user-login-page`<br>
-
-<br>`feat/export-excel-report` |
-| **`bug/`** hoặc **`fix/`** | Sửa lỗi phát sinh trong quá trình dev hoặc test. | `bug/fix-sidebar-collapse`<br>
-
-<br>`fix/cart-total-calculation` |
+| **`feat/`** | Phát triển tính năng mới, màn hình mới, hoặc nâng cấp chức năng. | `feat/user-login-page`, `feat/export-excel-report` |
+| **`bug/`** hoặc **`fix/`** | Sửa lỗi phát sinh trong quá trình dev hoặc test. | `bug/fix-sidebar-collapse`, `fix/cart-total-calculation` |
 | **`hotfix/`** | Sửa lỗi nghiêm trọng, khẩn cấp đang xảy ra trên bản chạy thật (Production). | `hotfix/payment-gateway-crash` |
 | **`refactor/`** | Tối ưu lại cấu trúc code, dọn dẹp code cũ nhưng **không** làm thay đổi tính năng. | `refactor/auth-service-logic` |
 | **`chore/`** | Các việc lặt vặt: cài đặt thư viện, cập nhật config, chỉnh sửa file hệ thống. | `chore/update-tailwind-config` |
