@@ -8,7 +8,7 @@ Dưới đây là bộ quy tắc (Git Workflow & Contribution Guidelines) đư�
 
 * Tất cả công việc đều phải được cập nhật trên **GitHub Project** đã tạo sẵn của team để Leader theo dõi tiến độ.
 * **Khi bắt đầu làm:** Chuyển thẻ task sang cột **In Progress** (Đang làm).
-* **Khi đã tạo PR:** Chuyển thẻ task sang cột **In Review** (Chờ duyệt) hoặc cập nhật trạng thái tương ứng.
+* **Khi đã tạo PR:** Chuyển thẻ task sang cột **In Branch** (Chờ duyệt) hoặc cập nhật trạng thái tương ứng.
 * **Khi hoàn thành (PR đã merge):** Đảm bảo task nằm ở cột **Done** (Hoàn thành).
 
 ---
